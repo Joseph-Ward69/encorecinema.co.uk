@@ -81,3 +81,7 @@ html { overflow-x: clip; } /* the glows and the projector beam spill past the ed
 .card.price .btn { text-align: center; }
 .card.price.best { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); }
 details summary { cursor: pointer; font-weight: 600; }
+
+/* Download page */
+.card.download { margin: 12px 0; }
+.card.download h3 { margin: 0 0 4px; }
