@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Encore Cinema: your own films and TV, in full quality, on the big screen</title>
-<meta name="description" content="Encore Cinema plays your own film and TV collection on Google TV, Android TV and Fire TV: original 4K files, Dolby Vision and lossless Dolby Atmos, untouched. Coming soon from the makers of Encore Audio.">
+<meta name="description" content="Encore Cinema plays your own film and TV collection on Google TV, Android TV and Fire TV: original 4K files, Dolby Vision and lossless Dolby Atmos, untouched. Try it free for 30 days. From the makers of Encore Audio.">
 <meta property="og:title" content="Encore Cinema: your own films and TV, in full quality, on the big screen">
-<meta property="og:description" content="Encore Cinema plays your own film and TV collection on Google TV, Android TV and Fire TV: original 4K files, Dolby Vision and lossless Dolby Atmos, untouched. Coming soon from the makers of Encore Audio.">
+<meta property="og:description" content="Encore Cinema plays your own film and TV collection on Google TV, Android TV and Fire TV: original 4K files, Dolby Vision and lossless Dolby Atmos, untouched. Try it free for 30 days. From the makers of Encore Audio.">
 <meta property="og:image" content="https://encorecinema.co.uk/assets/shots/tv-films.jpg">
 <link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/assets/site.css">
@@ -23,7 +23,6 @@
     <a href="/demo.html">Demo</a>
     <a href="/download.html">Download</a>
     <a href="/buy.html">Buy</a>
-    <a href="/#interest">Register interest</a>
   </nav>
 </div></header>
 <main>
@@ -34,16 +33,16 @@
     </div>
     <div class="hero-copy">
       <div class="badges">
-        <span class="badge">4K &amp; Dolby Vision</span><span class="badge">Lossless Dolby Atmos</span><span class="badge">Your own library</span><span class="badge">Coming soon</span>
+        <span class="badge">4K &amp; Dolby Vision</span><span class="badge">Lossless Dolby Atmos</span><span class="badge">Your own library</span><span class="badge">30-day free trial</span>
       </div>
       <h1>Your films and TV,<br><span class="grad">played the way they were mastered.</span></h1>
       <p class="lead">Encore Cinema turns your own collection into a beautiful cinema on your TV. It plays the original files, untouched:
         4K, Dolby Vision and HDR, with lossless Dolby TrueHD, Atmos and DTS-HD Master Audio for your sound system. No transcoding,
         no adverts, no streaming service deciding what you can watch.</p>
       <div class="buttons">
-        <a class="btn primary" href="#interest">Register interest</a>
+        <a class="btn primary" href="/download.html">Try it free for 30 days</a>
+        <a class="btn" href="/buy.html">Buy: £39, no subscription</a>
         <a class="btn" href="/demo.html">Try the demo</a>
-        <a class="btn" href="#features">See what it does</a>
       </div>
     </div>
     <div class="tv">
@@ -131,9 +130,9 @@
 
   <section id="questions">
     <h2>Questions</h2>
-    <details><summary>When can I get it, and what will it cost?</summary>
-      <p>Encore Cinema is in development now, and we'll open a beta first. Prices aren't decided yet. Register your interest below and
-        we'll tell you as soon as you can try it.</p></details>
+    <details><summary>What does it cost?</summary>
+      <p>£39, once, with no subscription, or £79 together with Encore Audio. Encore Cinema Server is free to try for 30 days first,
+        and the TV and phone app is free. See <a href="/buy.html">Buy</a>.</p></details>
     <details><summary>Does it change or compress my films?</summary>
       <p>No. It never transcodes: your TV box plays the original file. That means the box needs to support the format, which most modern
         4K streaming boxes do for HEVC, Dolby Vision and HDR10. The one thing it may do is decode a soundtrack your sound system
@@ -148,7 +147,8 @@
         take DTS, and there's a setting for TVs that pass DTS on to a soundbar that can't play it in full. We've tested this with a
         Fire TV Cube, an LG TV and a Sonos Arc Ultra.</p></details>
     <details><summary>Which TVs and boxes does it work with?</summary>
-      <p>It's made for Google TV and Android TV devices and Amazon Fire TV. During the beta we'll be testing on as many of them as we can. A phone app is planned.</p></details>
+      <p>It's made for Google TV and Android TV devices and Amazon Fire TV, and the same app works on Android phones and tablets,
+        at home or away. Try the <a href="/demo.html">demo</a> on your own TV first to see how it plays.</p></details>
     <details><summary>Where do the posters and film details come from?</summary>
       <p>Artwork and details saved beside your films come first, in the common Kodi format. Anything missing can be looked up online.</p></details>
     <details><summary>Do I need Encore Audio?</summary>
@@ -156,39 +156,13 @@
         internet radio.</p></details>
   </section>
 
-  <section id="interest">
-    <h2>Register your interest</h2>
-    <div class="interest">
-      <div>
-        <p class="lead" style="font-size:19px">Be first to hear when the Encore Cinema beta opens, and help shape it.</p>
-        <p class="muted">We'll only email you about Encore Cinema, and not often. Reply any time to be removed.</p>
-      </div>
-      <div>
-        <form class="js-form card form" action="https://formspree.io/f/mppqvkdq" method="POST" data-done="interest-done">
-          <input type="hidden" name="_subject" value="Encore Cinema website: registered interest">
-          <input type="hidden" name="form" value="encore-cinema-interest">
-          <!-- Spam trap: people never see or fill this in. -->
-          <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" class="trap" aria-hidden="true">
-          <div class="field-row">
-            <label for="i-name">Your name<input id="i-name" name="name" type="text" required autocomplete="name"></label>
-            <label for="i-email">Email address<input id="i-email" name="email" type="email" required autocomplete="email"></label>
-          </div>
-          <label for="i-device">What do you watch on?
-            <select id="i-device" name="device">
-              <option value="Google TV or Chromecast">Google TV or Chromecast with Google TV</option>
-              <option value="Android TV / Nvidia Shield">Android TV or Nvidia Shield</option>
-              <option value="Amazon Fire TV">Amazon Fire TV</option>
-              <option value="Something else">Something else</option>
-            </select>
-          </label>
-          <label class="check-line"><input type="checkbox" name="beta" value="yes"> I'd like to be a beta tester</label>
-          <p class="muted small">We use your details only to tell you about Encore Cinema. See the <a href="/privacy.html">privacy policy</a>.</p>
-          <div class="form-actions"><button class="btn primary" type="submit">Keep me posted</button><span class="form-status" role="status"></span></div>
-        </form>
-        <div id="interest-done" class="callout" hidden tabindex="-1">
-          <strong>Thank you, you're on the list.</strong> We'll email you when the Encore Cinema beta opens.
-        </div>
-      </div>
+  <section id="try">
+    <div class="callout">
+      <h3>Try it free for 30 days</h3>
+      <p class="muted" style="margin:6px 0 12px">Everything switched on, no card or account needed. If you like it, buy it once for £39,
+        or £79 together with Encore Audio. Your library and where you stopped carry straight on.</p>
+      <div class="buttons"><a class="btn primary" href="/download.html">Download Encore Cinema Server</a>
+        <a class="btn" href="/buy.html">Buy a licence key</a></div>
     </div>
   </section>
 </div>
@@ -200,7 +174,7 @@
   <a href="mailto:contact@encoreaudio.co.uk">contact@encoreaudio.co.uk</a><br>
   <span class="small-print">Dolby, Dolby Vision, Dolby Atmos and Dolby TrueHD are trade marks of Dolby Laboratories. Google TV and Android TV are trade marks of
   Google LLC. Fire TV is a trade mark of Amazon.com, Inc. Encore Cinema isn't endorsed by any of them.</span></div>
-  <nav><a href="https://encoreaudio.co.uk/">Encore Audio, for your music</a><a href="/demo.html">Try the demo</a><a href="/download.html">Download</a><a href="/buy.html">Buy</a><a href="/#interest">Register interest</a><a href="/privacy.html">Privacy</a><a href="https://encoreaudio.co.uk/licence.html">Licence agreement</a><a href="/open-source.html">Open source</a></nav>
+  <nav><a href="https://encoreaudio.co.uk/">Encore Audio, for your music</a><a href="/demo.html">Try the demo</a><a href="/download.html">Download</a><a href="/buy.html">Buy</a><a href="/privacy.html">Privacy</a><a href="https://encoreaudio.co.uk/licence.html">Licence agreement</a><a href="/open-source.html">Open source</a></nav>
 </div></footer>
 <script src="/assets/forms.js" defer></script>
 <script src="/assets/motion.js" defer></script>
