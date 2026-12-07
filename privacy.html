@@ -28,7 +28,7 @@
 <main>
 <div class="wrap doc">
   <h1>Privacy policy</h1>
-  <p class="muted">Last updated 6 December 2026</p>
+  <p class="muted">Last updated 7 December 2026</p>
 
   <p>Encore Cinema is made by Encore Audio Ltd ("we", "us"), a company registered in England and Wales (company number 17539933),
     registered office 128 City Road, London EC1V 2NX. We are responsible for your data. This policy covers the Encore Cinema TV app,
@@ -37,8 +37,8 @@
 
   <h2>The short version</h2>
   <ul>
-    <li>The Encore Cinema app and Encore Cinema Server <strong>send nothing to us</strong>. Your films, what you watch and your
-      settings stay in your home.</li>
+    <li>The Encore Cinema app and Encore Cinema Server <strong>send nothing about you to us</strong>. Your films, what you watch and your
+      settings stay in your home. (From version 1.1 the server checks once a day whether an update is out; see below.)</li>
     <li>There are <strong>no accounts, adverts, analytics or tracking</strong> in the app.</li>
     <li>This site has <strong>no cookies, analytics or tracking</strong>, and no adverts.</li>
     <li>If you buy a licence key, we keep only what we need to send it, resend it and keep our accounts. We never sell or share it.</li>
@@ -53,11 +53,18 @@
   <p>The app doesn't collect personal data, doesn't contact our servers, and has no accounts, adverts, analytics or crash reporting.
     If you play internet radio through it, your TV fetches the stream (and the station's logo) straight from the station you
     choose, as any radio player does.</p>
+  <p>The app doesn't check for updates itself (Google Play does that). If Encore Cinema Server or Encore Audio says a newer
+    version of itself is available, the app mentions it on its Settings page.</p>
 
   <h2>Encore Cinema Server</h2>
   <p>The server runs on your own computer and keeps its library, settings and paired TVs there. If you give it a TMDB key, it asks
     TMDB (The Movie Database) for posters and details of your films, sending the film titles and years it finds in your folders; see
     TMDB's privacy policy. Your licence key is checked on your computer, without contacting us.</p>
+  <p><strong>Update check</strong> (from version 1.1): once a day the server reads one small public file from our download server
+    (download.encoreaudio.co.uk) to see whether a newer Encore Cinema Server is out. It sends nothing about you, your computer
+    or your films, and the download server keeps no record of who checks. Nothing is installed unless you choose
+    <em>Update now</em>, and the download is checked to be exactly the file we published. Turn it off in the server's settings,
+    or on Linux with <code>encore-cinema --updates off</code>.</p>
 
   <h2>This website</h2>
   <p>The site is hosted by GitHub Pages, which, like any web host, records technical information such as IP addresses to deliver and protect
