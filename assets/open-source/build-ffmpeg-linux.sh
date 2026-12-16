@@ -1,5 +1,5 @@
 #!/bin/bash
-# Builds the FFmpeg sound decoders Encore Cinema uses (DTS incl. DTS-HD MA, TrueHD/MLP) and media3's JNI bridge
+# Builds the FFmpeg sound decoders Encore Cinema uses (DTS incl. DTS-HD MA, TrueHD/MLP, FLAC) and media3's JNI bridge
 # (src/main/jni/ffmpeg_jni.cc) into libffmpegJNI.so for each Android ABI, on a Linux PC:
 #   bash build-ffmpeg-linux.sh <ffmpeg-6.0.x source dir> <android-ndk-r26b dir> <out dir>
 # Then copy <out dir>/<abi>/libffmpegJNI.so into src/main/jniLibs/<abi>/.
@@ -13,7 +13,7 @@ set -eu
 FFMPEG="$(cd "$1" && pwd)"; NDK="$(cd "$2" && pwd)"; OUT="$(mkdir -p "$3" && cd "$3" && pwd)"
 HERE="$(cd "$(dirname "$0")" && pwd)"
 API=26   # = the app's minSdk
-DECODERS=(dca truehd mlp)
+DECODERS=(dca truehd mlp flac)
 TC="$NDK/toolchains/llvm/prebuilt/linux-x86_64/bin"
 JOBS="$(nproc)"
 OPTS="--target-os=android --enable-static --disable-shared --disable-doc --disable-programs --disable-everything

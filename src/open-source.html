@@ -8,8 +8,8 @@ Open-source software: Encore Cinema | The open-source software inside the Encore
 
   <h2>FFmpeg</h2>
   <p>When your TV or soundbar can't play a film's DTS or Dolby TrueHD soundtrack itself, the app turns it into lossless
-    surround sound using <a href="https://ffmpeg.org">FFmpeg</a>. We include only FFmpeg's DTS and TrueHD (MLP) sound
-    decoders, built from FFmpeg 6.0.1 without any of its GPL parts. That part of FFmpeg is licensed under the
+    surround sound using <a href="https://ffmpeg.org">FFmpeg</a>. We include only FFmpeg's DTS, TrueHD (MLP) and FLAC sound
+    decoders (FLAC is for older TV boxes whose own FLAC decoder fails), built from FFmpeg 6.0.1 without any of its GPL parts. That part of FFmpeg is licensed under the
     <a href="/assets/open-source/COPYING.LGPLv2.1">GNU Lesser General Public License, version 2.1 or later</a>.</p>
   <p>FFmpeg is built into a small library in the app, <code>libffmpegJNI.so</code>, together with the code that connects it
     to the app's player (from AndroidX Media3, Apache License 2.0). Everything you need to change FFmpeg and build that
