@@ -1,2 +1,2 @@
-cfbd30ccd7246c0822f09320baf26ca4fbf3fb0127c9cde802122b05a05a8d8e  EncoreCinemaServerSetup-1.0.1.exe
-1f64cfb2e0ef1dcecccd55c4269554dfbe7601bcada52c54f8a34a4211772fce  encore-cinema-linux-1.0.1.tar.gz
+56356c47793d59b1e0eae059d9fa73f543b5ddf3a52e6e7a299b00448598c2d2  EncoreCinemaServerSetup-1.1.0.exe
+722de1f4e086ddf65e2de439a2bf140c9b3de5c15533a1b75c043019d3b1c219  encore-cinema-linux-1.1.0.tar.gz
